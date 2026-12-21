@@ -4,7 +4,7 @@ Practice quiz for the Network Programming course (UTM), Lectures 1–5:
 concurrency and multithreading, shared state / races / locks, async / queues / cancellation,
 TCP sockets, JSON and XML.
 
-**Open it:** https://gabr1elaa.github.io/pr-midterm/
+**Open it:** https://gabr1elaa.github.io/pr-quizes/
 
 - 185 multiple-choice and true/false questions, including all questions from the previous quizzes
 - Practice mode with instant feedback, explanations and the slide each answer comes from
